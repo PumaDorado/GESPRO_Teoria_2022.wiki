@@ -4,5 +4,5 @@ Welcome to the GESPRO_Teoria_2022 wiki!
 
 1. ## [Quienes somos](Quienes-somos)
 2. ## Descripcion del proyecto
-3. ## Estado del proyecto
+3. ## Linea de tiempo del proyecto
 4. ## Requisitos del entorno
