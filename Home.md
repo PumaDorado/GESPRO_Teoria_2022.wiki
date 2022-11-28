@@ -1,2 +1,8 @@
 Welcome to the GESPRO_Teoria_2022 wiki!
 
+# Indice
+
+1. ## Quienes somos
+2. ## Descripcion del proyecto
+3. ## Estado del proyecto
+4. ## Requisitos del entorno
