@@ -7,10 +7,4 @@ Welcome to the GESPRO_Teoria_2022 wiki!
 + ## [Linea de tiempo del proyecto](Línea-de-tiempo)
 + ## [Requisitos del entorno](Requisitos-de-entorno)
 + ## Funcionalidades
-> + Sistema Logeo
-> + Sistema de añadir notas
-> + Sistema página principal
-> + Foro asignatura
-> + Tutorial
-> + Repositorio propio
 
