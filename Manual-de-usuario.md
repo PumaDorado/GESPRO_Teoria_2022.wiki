@@ -9,4 +9,3 @@ Por motivos de privacidad y seguridad, para acceder a la aplicación se necesita
 
 # Funcionalidades de la aplicación
 Las funcionalidades han sido redactadas en el apartado [funcionalidades](Funcionalidades), acceder a este apartado para mas información.
-
