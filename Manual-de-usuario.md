@@ -7,3 +7,6 @@ La instalación de la aplicación se procederá a hacer de las siguientes manera
 
 Por motivos de privacidad y seguridad, para acceder a la aplicación se necesitará de un usuario y contraseña que será otorgada por la entidad educativa.
 
+# Funcionalidades de la aplicación
+Las funcionalidades han sido redactadas en el apartado [funcionalidades](Funcionalidades), acceder a este apartado para mas información.
+
