@@ -2,6 +2,7 @@
 
 * [Indice](HOME)
 * [Manual de usuario](Manual-de-usuario)
+* [Línea de tiempo](Línea-de-tiempo)
 
 ### **Funcionalidades**
 * [Sistema Logeo](Sistema-Logeo)
