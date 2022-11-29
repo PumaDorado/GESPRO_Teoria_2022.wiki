@@ -1,3 +1,5 @@
 **Wiki**
 
-* [Home](HOME)
+* [Indice](HOME)
+
+**Funcionalidades**
