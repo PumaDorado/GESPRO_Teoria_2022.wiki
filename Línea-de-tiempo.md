@@ -1,5 +1,5 @@
 # Semana 0
-[![Estado del proyecto](https://travis-ci.org/joemccann/dillinger.svg?branch=master)]()
+[![Estado del proyecto](https://github.com/PumaDorado/GESPRO_Teoria_2022/blob/main/EstadoEnDesarrollo.png)]()
 
 _Estado del proyecto:_ **En desarrollo**
 
