@@ -1,6 +1,7 @@
 ### **Wiki**
 
 * [Indice](HOME)
+* [Manual de usuario](Manual-de-usuario)
 
 ### **Funcionalidades**
 * [Sistema Logeo](Sistema-Logeo)
