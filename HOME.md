@@ -10,7 +10,7 @@ Somos un grupo de alumnos de la universidad de Burgos de 3º de Ingeniería info
 
 # Indice
 
-+ ## [Linea de tiempo del proyecto](Línea-de-tiempo)
-+ ## [Funcionalidades](Funcionalidades)
++ ## [Linea de tiempo del proyecto](https://github.com/PumaDorado/GESPRO_Teoria_2022/wiki/Línea-de-tiempo)
++ ## [Funcionalidades](https://github.com/PumaDorado/GESPRO_Teoria_2022/wiki/Funcionalidades)
 + ## [Manual de usuario](https://github.com/PumaDorado/GESPRO_Teoria_2022/wiki/Manual-de-usuario)
 
